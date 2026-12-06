@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobai Damba — Software Developer</title>
+  <meta name="description" content="Jobai Damba is a software developer building fast, accessible and well-crafted web products." />
+  <meta name="theme-color" content="#f2efe9" />
+
+  <!-- Apply the saved or system theme before first paint (prevents a flash) -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (dark ? "dark" : "light");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="Jobai Damba, back to top">
+      <span class="logo__mark">J</span><span class="logo__text">Jobai Damba<span class="logo__dot">.</span></span>
+    </a>
+
+    <nav aria-label="Main">
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="theme-switch" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Night mode" title="Toggle day / night (T)">
+        <span class="theme-switch__stars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="theme-switch__thumb" aria-hidden="true"></span>
+      </button>
+      <a href="#contactForm" class="btn btn--accent btn--sm nav__cta">Hire me</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="blob blob--3"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__spot"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__text">
+        <a href="#contact" class="badge reveal">
+          <span class="pulse" aria-hidden="true"></span> Available for new projects
+        </a>
+
+        <h1 class="hero__title reveal" aria-label="Hi, I'm Jobai. I build web apps, clean APIs and fast interfaces.">
+          <span class="hero__line" aria-hidden="true">Hi, I'm Jobai.</span>
+          <span class="hero__line" aria-hidden="true">I build <span class="typed" id="typed">web apps</span><span class="caret"></span></span>
+        </h1>
+
+        <p class="hero__lead reveal">
+          Software developer turning ideas into fast, accessible and beautifully crafted
+          products, from pixel-perfect front-ends to solid back-end systems.
+        </p>
+
+        <div class="hero__cta reveal">
+          <a href="#work" class="btn btn--accent magnetic">
+            See my work
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+          <a href="cv/Jobai-Damba-CV.pdf" class="btn btn--outline magnetic" download>Download CV</a>
+        </div>
+        </div>
+
+        <div class="hero__photo reveal">
+          <div class="cutout">
+            <span class="cutout__ring" aria-hidden="true"></span>
+            <span class="cutout__arch" aria-hidden="true"></span>
+            <img class="cutout__img" src="images/jobai-damba.webp" alt="Portrait of Jobai Damba" width="900" height="908" fetchpriority="high" decoding="async" />
+            <span class="cutout__chip cutout__chip--a" aria-hidden="true"><b>8+</b> years experience</span>
+            <span class="cutout__chip cutout__chip--b" aria-hidden="true"><span class="pulse pulse--sm"></span> Laravel · Vue</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__meta reveal">
+        <div class="meta"><span class="meta__label">Based in</span><span data-city>Philippines</span></div>
+        <div class="meta"><span class="meta__label">Local time</span><span id="localTime">--:--</span></div>
+        <div class="meta"><span class="meta__label">Focus</span><span>Full-stack · Web</span></div>
+        <a href="#about" class="scroll-cue">Scroll <span class="scroll-cue__line"></span></a>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-label="Technologies I work with">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>Vue.js</li><li>JavaScript</li>
+          <li>MySQL</li><li>Supabase</li><li>Stripe</li><li>Tailwind</li><li>React</li>
+        </ul>
+        <ul class="marquee__group" aria-hidden="true">
+          <li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>Vue.js</li><li>JavaScript</li>
+          <li>MySQL</li><li>Supabase</li><li>Stripe</li><li>Tailwind</li><li>React</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__top">
+          <header class="about__head reveal">
+            <span class="section__label">(01) About</span>
+            <h2 class="section__title">Clean code.<br />Precise <em>results</em>.</h2>
+          </header>
+
+          <div class="about__intro reveal">
+            <p class="about__lead">
+              I'm Jobai Damba, a full-stack developer working mainly in PHP, with
+              <strong>Laravel</strong> and <strong>CodeIgniter</strong> on the back end and
+              <strong>Vue</strong> on the front end.
+            </p>
+            <p>
+              I build fast, dependable websites and web apps for real businesses: lead-generating
+              sites, quote flows, customer portals and integrations with tools like Stripe,
+              QuickBooks Desktop and Pipedrive.
+            </p>
+            <p>
+              I care about the details most people never see: clean data models, predictable code,
+              fast pages and interfaces that simply make sense.
+            </p>
+          </div>
+        </div>
+
+        <dl class="stats reveal">
+          <div class="stats__item"><dt>Years of experience</dt><dd data-count="8" data-suffix="+">0</dd></div>
+          <div class="stats__item"><dt>Client websites live</dt><dd data-count="7">0</dd></div>
+          <div class="stats__item"><dt>Projects built</dt><dd data-count="20" data-suffix="+">0</dd></div>
+          <div class="stats__item"><dt>Client Satisfaction</dt><dd data-count="100" data-suffix="%">0</dd></div>
+        </dl>
+
+        <div class="about__grid">
+          <div class="profile reveal">
+            <p class="block__label"><span>A</span> Profile</p>
+            <dl class="spec">
+              <div><dt>Name</dt><dd>Jobai Damba</dd></div>
+              <div><dt>Role</dt><dd>Full-stack Software Developer</dd></div>
+              <div><dt>Core stack</dt><dd>Laravel · CodeIgniter · Vue</dd></div>
+              <div><dt>Industries</dt><dd>Construction, outbuildings &amp; marketing</dd></div>
+              <div><dt>Based in</dt><dd data-city>Philippines</dd></div>
+              <div><dt>Status</dt><dd class="spec__status"><span class="pulse pulse--sm" aria-hidden="true"></span> Available for projects</dd></div>
+            </dl>
+          </div>
+
+          <div class="term-wrap reveal">
+            <p class="block__label"><span>B</span> Terminal <small>type a command</small></p>
+            <div class="term" id="terminal">
+              <div class="term__bar">
+                <span></span><span></span><span></span>
+                <em>visitor@jobai: ~</em>
+              </div>
+              <div class="term__body" id="termBody" aria-live="polite"></div>
+              <form class="term__form" id="termForm" autocomplete="off">
+                <label for="termInput" class="term__prompt">➜ ~</label>
+                <input id="termInput" class="term__input" type="text" spellcheck="false" placeholder="type 'help'" />
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="toolbox reveal">
+          <p class="block__label"><span>C</span> Toolbox</p>
+          <div class="toolbox__grid">
+          <div class="globe" id="toolGlobe" aria-hidden="true"><div class="globe__hint">drag to spin</div></div>
+          <dl class="spec spec--tools">
+            <div><dt>Backend</dt><dd><ul class="chips"><li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>REST APIs</li><li>GraphQL</li></ul></dd></div>
+            <div><dt>Frontend</dt><dd><ul class="chips"><li>HTML &amp; CSS</li><li>JavaScript</li><li>TypeScript</li><li>Vue.js</li><li>React</li><li>Next.js</li><li>Tailwind</li></ul></dd></div>
+            <div><dt>Data</dt><dd><ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>Supabase</li><li>MongoDB</li><li>Redis</li><li>Firebase</li></ul></dd></div>
+            <div><dt>Integrations</dt><dd><ul class="chips"><li>Stripe</li><li>QuickBooks Desktop</li><li>Pipedrive</li></ul></dd></div>
+            <div><dt>Tools</dt><dd><ul class="chips"><li>Git</li><li>Docker</li><li>GitHub Actions</li><li>Linux</li><li>AWS</li><li>Vercel</li></ul></dd></div>
+          </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__label">(02) Selected work</span>
+          <h2 class="section__title">Websites I've <em>worked on</em>.</h2>
+          <p class="section__sub">Lead-generating sites for builders, barn and shed companies, from 3D building designers and instant quotes to rent-to-own flows and dealer networks.</p>
+        </header>
+
+        <div class="work">
+          <!-- 01 · Defyned SEO (featured) -->
+          <article class="project project--featured reveal">
+            <a class="project__art" href="https://defynedseo.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#ff7a45; --c2:#ffcf6b; --c3:#ff4f8b">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>defynedseo.com</span></div>
+                <div class="shot__view"><img src="images/defynedseo.webp" alt="" width="1200" height="2333" loading="eager" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>01</span><span>Marketing agency · Ohio</span></div>
+              <h3 class="project__title">Defyned SEO</h3>
+              <p>Website for a digital marketing agency serving contractors, builders and shed companies: web design, SEO and ads services, package comparison, a client portfolio and a free-consultation booking flow.</p>
+              <ul class="tags"><li>Agency site</li><li>Service pages</li><li>Lead forms</li><li>Portfolio</li></ul>
+              <div class="project__links">
+                <a href="https://defynedseo.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 · DIY Pole Barns -->
+          <article class="project reveal">
+            <a class="project__art" href="https://www.diypolebarns.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#2f6f4f; --c2:#9ad17b; --c3:#e8c468">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>diypolebarns.com</span></div>
+                <div class="shot__view"><img src="images/diypolebarns.webp" alt="" width="1200" height="2333" loading="lazy" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>02</span><span>Pole barn kits</span></div>
+              <h3 class="project__title">DIY Pole Barns</h3>
+              <p>Pole barn kit retailer with an instant quote tool, a 3D pole barn designer, colour selector, pricing, financing and a builder finder.</p>
+              <ul class="tags"><li>3D designer</li><li>Instant quote</li><li>Colour tool</li><li>Financing</li></ul>
+              <div class="project__links">
+                <a href="https://www.diypolebarns.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 · Elite Portable Buildings -->
+          <article class="project reveal">
+            <a class="project__art" href="https://www.eliteportablebuildings.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#7c5cff; --c2:#5ee7df; --c3:#b490ff">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>eliteportablebuildings.com</span></div>
+                <div class="shot__view"><img src="images/elite.webp" alt="" width="1200" height="2333" loading="lazy" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>03</span><span>Sheds &amp; cabins · Ohio</span></div>
+              <h3 class="project__title">Elite Portable Buildings</h3>
+              <p>Shed, cabin and garage dealer with a "Design in 3D" tool, quote form, rent-to-own and financing, sale inventory and local location pages.</p>
+              <ul class="tags"><li>3D configurator</li><li>Rent-to-own</li><li>Inventory</li><li>Local SEO</li></ul>
+              <div class="project__links">
+                <a href="https://www.eliteportablebuildings.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 · Nolan's Storage Solutions -->
+          <article class="project reveal">
+            <a class="project__art" href="https://nolansstoragesolutions.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#0ea5e9; --c2:#a5f3fc; --c3:#2563eb">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>nolansstoragesolutions.com</span></div>
+                <div class="shot__view"><img src="images/nolans.webp" alt="" width="1200" height="2333" loading="lazy" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>04</span><span>Storage buildings · Florida</span></div>
+              <h3 class="project__title">Nolan's Storage Solutions</h3>
+              <p>Portable buildings, carports and steel structures: a product catalog with starting prices, full inventory, gallery and rent-to-own, financing and leasing options.</p>
+              <ul class="tags"><li>Product catalog</li><li>Inventory</li><li>Quote form</li><li>Leasing</li></ul>
+              <div class="project__links">
+                <a href="https://nolansstoragesolutions.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 · StruxSure Plans -->
+          <article class="project reveal">
+            <a class="project__art" href="https://struxsureplans.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#1e3a8a; --c2:#3b82f6; --c3:#0f172a">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>struxsureplans.com</span></div>
+                <div class="shot__view"><img src="images/struxsure.webp" alt="" width="1200" height="2333" loading="lazy" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>05</span><span>B2B · Structural plans</span></div>
+              <h3 class="project__title">StruxSure Plans</h3>
+              <p>Structural plan service for builders and suppliers, with flat-rate pricing, quote requests, online invoice payment, client login and partner pages.</p>
+              <ul class="tags"><li>B2B</li><li>Pricing tiers</li><li>Invoice payment</li><li>Client login</li></ul>
+              <div class="project__links">
+                <a href="https://struxsureplans.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 · Landmark Barns -->
+          <article class="project reveal">
+            <a class="project__art" href="https://www.landmarkbarns.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#9a3412; --c2:#fdba74; --c3:#78350f">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>landmarkbarns.com</span></div>
+                <div class="shot__view"><img src="images/landmark.webp" alt="" width="1200" height="2333" loading="lazy" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>06</span><span>Pole barn kits · Dealers</span></div>
+              <h3 class="project__title">Landmark Barns</h3>
+              <p>Post-frame pole barn kits sold through a national dealer network: a dealer locator, become-a-dealer sign-up, dealer dashboard login and educational content.</p>
+              <ul class="tags"><li>Dealer locator</li><li>Dealer portal</li><li>Lead capture</li></ul>
+              <div class="project__links">
+                <a href="https://www.landmarkbarns.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 · Hoover Buildings -->
+          <article class="project reveal">
+            <a class="project__art" href="https://hooverbuildings.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" style="--c1:#f43f5e; --c2:#fb923c; --c3:#fde047">
+              <div class="shot">
+                <div class="shot__bar"><i></i><i></i><i></i><span>hooverbuildings.com</span></div>
+                <div class="shot__view"><img src="images/hoover.webp" alt="" width="1200" height="2333" loading="lazy" decoding="async" /></div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>07</span><span>Post-frame · The Carolinas</span></div>
+              <h3 class="project__title">Hoover Buildings</h3>
+              <p>Pole buildings, horse barns, garages and hangars, with a multi-step quote estimator, 3D design tool, project gallery, reviews and a blog.</p>
+              <ul class="tags"><li>Quote estimator</li><li>3D design</li><li>Gallery</li><li>Blog</li></ul>
+              <div class="project__links">
+                <a href="https://hooverbuildings.com/" class="link-arrow" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__label">(03) Experience</span>
+          <h2 class="section__title">Where I've been <em>building</em>.</h2>
+        </header>
+
+        <ol class="xp">
+          <li class="xp__item reveal">
+            <span class="xp__date">Mar 2019 — Present</span>
+            <div class="xp__main">
+              <h3>Freelance Full Stack Developer</h3>
+              <p>Delivering tailored web solutions for diverse clients with a focus on responsive design, performance, and high-quality user experiences driven by iterative client feedback.</p>
+              <ul class="xp__points"><li>Designed and developed custom websites for small businesses and startups</li><li>Improved user engagement through optimized UI/UX practices</li><li>Provided ongoing maintenance, analytics tracking &amp; client support</li></ul>
+            </div>
+            <span class="xp__company">Self-employed<small>Remote</small></span>
+          </li>
+          <li class="xp__item reveal">
+            <span class="xp__date">Mar 2022 — Jan 2026</span>
+            <div class="xp__main">
+              <h3>Full Stack Developer</h3>
+              <p>Building scalable and user-friendly web applications, collaborating with cross-functional teams to enhance functionality, maintain code quality, and improve performance across deployments.</p>
+              <ul class="xp__points"><li>Built and maintained enterprise-grade web platforms</li><li>Collaborated closely with UI/UX designers and backend engineers</li><li>Optimized system performance &amp; feature delivery efficiency</li></ul>
+            </div>
+            <span class="xp__company">R2M IT Solutions Inc.<small>Philippines</small></span>
+          </li>
+          <li class="xp__item reveal">
+            <span class="xp__date">Dec 2018 — Mar 2019</span>
+            <div class="xp__main">
+              <h3>IT Officer</h3>
+              <p>Managed eClaims processing and system administration ensuring efficient operation of hospital information systems and data integrity/security.</p>
+              <ul class="xp__points"><li>Oversaw IT infrastructure &amp; system troubleshooting</li><li>Supported staff with technical issues and system upgrades</li><li>Ensured data security &amp; compliance with hospital policies</li></ul>
+            </div>
+            <span class="xp__company">Cruzado Medical Hospital<small>Philippines</small></span>
+          </li>
+          <li class="xp__item reveal">
+            <span class="xp__date">Apr 2017 — Jun 2017</span>
+            <div class="xp__main">
+              <h3>Full Stack Developer Intern</h3>
+              <p>Collaborated with a development team to create a school management system contributing to both front-end and back-end functionality and usability improvements.</p>
+              <ul class="xp__points"><li>Designed and implemented UI components for administrative use</li><li>Assisted in database integration, testing &amp; bug fixes</li><li>Enhanced overall system usability and user satisfaction</li></ul>
+            </div>
+            <span class="xp__company">USM Administration<small>Philippines</small></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="container contact__inner">
+        <span class="section__label reveal">(04) Contact</span>
+        <h2 class="contact__title reveal">Let's build something <em>great</em> together.</h2>
+        <p class="contact__lead reveal">Have a project in mind, a role to fill, or just want to say hi? My inbox is always open.</p>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="contact-form__row">
+            <label class="field">
+              <span class="field__label">Your name</span>
+              <input class="field__input" type="text" name="name" autocomplete="name" required maxlength="100" placeholder="Jane Doe" />
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" type="email" name="email" autocomplete="email" required maxlength="150" placeholder="jane@company.com" />
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">Subject</span>
+            <input class="field__input" type="text" name="subject" maxlength="150" placeholder="New website, a role, or just hello" />
+          </label>
+          <label class="field">
+            <span class="field__label">Message</span>
+            <textarea class="field__input field__input--area" name="message" rows="5" required maxlength="5000" placeholder="Tell me a bit about your project…"></textarea>
+          </label>
+          <!-- honeypot: real visitors never see or fill this -->
+          <input class="contact-form__hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <div class="contact-form__foot">
+            <p class="contact-form__status" id="formStatus" role="status" aria-live="polite"></p>
+            <button class="btn btn--accent magnetic contact-form__submit" type="submit">
+              <span class="contact-form__label">Send message</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </button>
+          </div>
+        </form>
+
+        <p class="contact__or reveal">or email me directly</p>
+        <div class="contact__actions reveal">
+          <button class="email-btn magnetic" id="copyEmail" type="button" data-email="jobaidamba@gmail.com">
+            <span class="email-btn__text">jobaidamba@gmail.com</span>
+            <span class="email-btn__hint">Click to copy</span>
+          </button>
+        </div>
+
+        <ul class="socials reveal">
+          <li><a href="https://github.com/Hizzka" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="cv/Jobai-Damba-Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__row">
+      <p>© <span id="year"></span> Jobai Damba. Built with care &amp; too much coffee.</p>
+      <p class="footer__hint">Press <kbd>T</kbd> to switch day / night</p>
+      <a href="#top" class="link-arrow">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="footer__mark" aria-hidden="true">Jobai</div>
+  </footer>
+
+  <!-- ================= FLOATING CHAT FORM ================= -->
+  <div class="chat" id="chat">
+    <section class="chat__panel" id="chatPanel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+      <header class="chat__head">
+        <span class="chat__avatar">
+          <img src="images/jobai.webp" alt="" width="40" height="40" loading="lazy" decoding="async" />
+          <i class="chat__online" aria-hidden="true"></i>
+        </span>
+        <span class="chat__who">
+          <strong id="chatTitle">Jobai Damba</strong>
+          <small>Usually replies within a day</small>
+        </span>
+        <button class="chat__close" id="chatClose" type="button" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+      </header>
+
+      <div class="chat__body" id="chatBody">
+        <div class="chat__bubble chat__bubble--in">Hi there 👋 Have a project in mind or a role to fill? Leave a message and I'll reply by email.</div>
+      </div>
+
+      <form class="chat__form" id="chatForm" novalidate>
+        <div class="chat__row">
+          <input class="field__input chat__input" type="text" name="name" autocomplete="name" required maxlength="100" placeholder="Your name" aria-label="Your name" />
+          <input class="field__input chat__input" type="email" name="email" autocomplete="email" required maxlength="150" placeholder="Your email" aria-label="Your email" />
+        </div>
+        <div class="chat__compose">
+          <textarea class="field__input chat__input chat__msg" name="message" rows="2" required maxlength="5000" placeholder="Write a message…" aria-label="Message"></textarea>
+          <button class="chat__send contact-form__submit" type="submit" aria-label="Send message">
+            <span class="contact-form__label" hidden>Send message</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-4 16-4-6-8-2Z" /><path d="m12 14 8-10" /></svg>
+          </button>
+        </div>
+        <input class="contact-form__hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="contact-form__status chat__status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <button class="fab" id="fabMessage" type="button" aria-label="Open chat" aria-expanded="false" aria-controls="chatPanel">
+      <span class="fab__label">Message me</span>
+      <span class="fab__icon" aria-hidden="true">
+        <svg class="fab__open" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" /><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" /></svg>
+        <svg class="fab__shut" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></svg>
+      </span>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
