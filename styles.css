@@ -429,6 +429,9 @@ em { font-style: normal; color: var(--accent-text); }
    where a side-by-side layout leaves a big empty band under the content */
 @media (max-width: 860px), (max-width: 1100px) and (orientation: portrait) {
   .hero__content { grid-template-columns: 1fr; }
+  .hero__text { text-align: center; }
+  .hero__lead { margin-inline: auto; }
+  .hero__cta { justify-content: center; }
   .hero__photo { order: -1; justify-self: center; width: min(300px, 78vw); margin-bottom: 1rem; }
   .cutout__chip { padding: 0.38rem 0.7rem; font-size: 0.64rem; gap: 0.35rem; }
   .cutout__chip b { font-size: 0.85rem; }
